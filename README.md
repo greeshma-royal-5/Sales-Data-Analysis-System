@@ -39,3 +39,14 @@ A Python-based Sales Management System that stores sales records, manages custom
 
 ## Project Type
 Python, SQL and Database Management Project.
+
+## Project Screenshots
+
+### Sales Revenue Chart
+![Sales Chart](Sales_Chart.png)
+
+### Sales Records
+![Sales Records](Sales_Records.png)
+
+### Sales Summary
+![Sales Summary](Sales_Summary.png)
